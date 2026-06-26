@@ -1,0 +1,14 @@
+# Document Q&A Chatbot — dependencies
+# Tested with Python 3.11 (also compatible with 3.12)
+
+langchain==1.3.11
+langchain-community==0.4.2
+langchain-huggingface>=0.1.2
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.1
+transformers>=4.44.0,<6.0.0
+torch>=2.2.0,<3.0.0
+pypdf>=4.2.0
+streamlit>=1.37.0
+tiktoken>=0.7.0
+accelerate>=0.33.0
